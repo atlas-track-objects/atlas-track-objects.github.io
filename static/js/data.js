@@ -32,7 +32,13 @@ window.SITE = {
   ],
   // HTML.
   abstract: 'Tracking objects through transformations is essential for understanding real-world dynamics. Recent work has extended traditional object tracking to detect state changes. However, existing methods require an initial object prompt and detect only its decompositions, missing assembly events, which begin with multiple objects rather than one. We therefore introduce a prompt-free formulation of this task, where the goal is to recover all object tracks and detect both decomposition and assembly events given only a video. Our key insight is that assembly is decomposition in reverse. Building on this insight, we present <strong>Atlas</strong>, a zero-shot system that constructs and jointly reasons over forward and reverse spatiotemporal partitions to recover object tracks and their transformations. We further introduce OmniST, a benchmark with dense annotations of objects and both transformation types. On OmniST, Atlas recovers more than twice as many state changes as prior methods while remaining competitive on existing benchmarks that only evaluate decomposition.',
-  bibtex: 'Coming soon!',
+  bibtex: `
+@article{lam2026tracking,
+  title={Tracking Objects Through Assembly and Decomposition},
+  author={Lam, Cheryl and Sun, Yihong and Hariharan, Bharath},
+  journal={arXiv preprint arXiv:2611.26269},
+  year={2026}
+}`,
 
   // Methodology walkthrough. `video` (or `videos`, shown one above the other) is relative to static/results without extension.
   method: {
